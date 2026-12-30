@@ -1,125 +1,172 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Mustapha OURHALOUCH | Portfolio</title>
-
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Portfolio de Mustapha OURHALOUCH, étudiant en Bachelor Big Data. Projets en ingénierie des données, analyse et Business Intelligence. Stage PFE à partir d’avril 2027.">
+  <meta property="og:title" content="Mustapha OURHALOUCH — Portfolio Big Data">
+  <meta property="og:description" content="Projets, parcours et compétences en Big Data, analyse et développement informatique.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <title>Mustapha OURHALOUCH — Portfolio Big Data</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-<header class="header">
-
-<nav class="navbar">
-    <div class="logo">Mustapha <span>OURHALOUCH</span></div>
-
-    <ul class="nav-links">
-        <li><a href="#about">À propos</a></li>
-        <li><a href="#skills">Compétences</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-
-    <button id="darkModeBtn" title="Changer mode">🌙</button>
-</nav>
-
-<div class="hero">
-    <img src="photo.jpg" class="profile-pic">
-
-    <h1>Développeur Web</h1>
-
-    <p>Création de sites modernes • portfolios • mini e-commerce</p>
-
-    <div class="buttons">
-        <a href="#contact" class="btn-primary">Me contacter</a>
-        <a href="cv-mustapha.pdf" class="btn-secondary">CV</a>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-shell wrap">
+      <a href="#accueil" class="brand" aria-label="Mustapha Ourhalouch, accueil"><svg class="brand-mark" width="35" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="m18 2 14 8v16l-14 8-14-8V10z" stroke="currentColor" stroke-width="1.5"/><path d="M9 23V13l6 4 3-6 4 6 5-4v10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/></svg>Mustapha<span class="brand-end">.dev</span></a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="#accueil" aria-current="location">Accueil</a>
+        <a href="#projets">Projets</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a class="mobile-contact" href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="theme" aria-label="Activer le thème clair" title="Activer le thème clair"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg></button>
+        <a href="#contact" class="nav-contact">Contact <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></a>
+        <button class="hamburger icon-button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
     </div>
-</div>
-
-</header>
-
-<main>
-
-<section id="about" class="reveal">
-<h2>À propos</h2>
-<p>
-Technicien supérieur en informatique avec une expérience en structuration et gestion de l’information.
-Capable de concevoir et de gérer des bases de données. Solides capacités d’analyse.
-Intéressé par l’archivage numérique et la gestion électronique des documents.
-Sérieux, rigoureux, organisé et doté d’un bon esprit d’équipe.
-</p>
-</section>
-
-<section id="skills" class="reveal">
-<h2>Compétences</h2>
-
-<div class="skills-grid">
-<div class="skill">💻 HTML / CSS</div>
-<div class="skill">⚙️ JavaScript</div>
-<div class="skill">☕ Spring Boot</div>
-<div class="skill">⚛️ React</div>
-</div>
-
-</section>
-
-<section id="services" class="reveal">
-<h2>Services</h2>
-
-<div class="services-grid">
-
-<div class="service-card">
-<h3>🌐 Site web</h3>
-<p>Sites modernes et responsives</p>
-</div>
-
-<div class="service-card">
-<h3>👤 Portfolio</h3>
-<p>Design professionnel</p>
-</div>
-
-<div class="service-card">
-<h3>🛠️ Maintenance</h3>
-<p>Optimisation et corrections</p>
-</div>
-
-<div class="service-card">
-<h3>🛒 E-commerce</h3>
-<p>Boutiques simples</p>
-</div>
-
-</div>
-
-</section>
-
-<section id="contact" class="reveal">
-<h2>Me contacter</h2>
-
-<p style="text-align:center; margin-bottom:15px;">
-Disponible pour projets web, stages ou collaborations.
-</p>
-
-<form id="contactForm">
-<input type="text" id="name" placeholder="Votre nom" required>
-<input type="email" id="email" placeholder="Votre email" required>
-<textarea id="message" placeholder="Votre message" required></textarea>
-
-<button type="submit">Envoyer via WhatsApp</button>
-</form>
-
-</section>
-
-</main>
-
-<footer>
-<p>© 2025 Mustapha Ourhalouch – Développeur Web Junior</p>
-</footer>
-
-<script src="script.js"></script>
-
+  </header>
+  <main id="contenu">
+    <section id="accueil" class="hero" aria-labelledby="name">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="availability"><i></i> Disponible pour un stage PFE <span>— Avril 2027</span></p>
+          <p class="intro"><span></span> Bonjour, je suis</p>
+          <h1 id="name" aria-label="Mustapha Ourhalouch"><span>Mustapha</span><span>OURHALOUCH<span class="name-dot">.</span></span></h1>
+          <p class="role">Étudiant en Big Data</p>
+          <p class="specialty"><span aria-hidden="true">&gt;_</span> <span id="specialty">Data Engineering</span><i aria-hidden="true"></i></p>
+          <p class="hero-desc">Étudiant en Bachelor Big Data, passionné par l’exploitation des données, le développement informatique et la conception de solutions intelligentes.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projets">Découvrir mes projets <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+            <a class="button secondary" href="assets/CV_Mustapha_Ourhalouch.pdf" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg> Télécharger mon CV</a>
+          </div>
+          <a href="#contact" class="hero-contact">Me contacter <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></a>
+        </div>
+        <div class="visual">
+          <div class="orbital">
+            <img class="orbits" src="assets/orbits.svg" alt="" width="500" height="500">
+            <div class="portrait"><img src="assets/portrait.webp" alt="Portrait de Mustapha Ourhalouch" width="489" height="555" fetchpriority="high"></div>
+            <div class="satellite sat-python"><img src="assets/logos/python.svg" alt="">Python</div>
+            <div class="satellite sat-sql"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#db"></use></svg>SQL</div>
+            <div class="satellite sat-bi"><img src="assets/logos/powerbi.svg" alt="">Power BI</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot wrap"><div><a href="https://github.com/Ourhalouch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></a><span class="sep"></span><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"></use></svg> Témara, Maroc</span></div><a class="scroll-link" href="#projets"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mouse"></use></svg> Défiler <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"></use></svg></a></div>
+    </section>
+    <section id="projets" class="section projects">
+      <div class="wrap">
+        <div class="section-title"><div><p class="kicker"><span></span> Portfolio</p><h2>Projets sélectionnés<span>.</span></h2></div><span class="project-count" id="project-count" aria-live="polite">06 projets</span></div>
+        <div class="filters" aria-label="Filtrer les projets"><button type="button" aria-pressed="true" data-filter="Tous"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grid"></use></svg>Tous</button><button type="button" aria-pressed="false" data-filter="Big Data">Big Data</button><button type="button" aria-pressed="false" data-filter="Data Analysis">Data Analysis</button><button type="button" aria-pressed="false" data-filter="Business Intelligence">Business Intelligence</button><button type="button" aria-pressed="false" data-filter="Développement">Développement</button></div>
+        <div class="projects-grid">
+          <article class="project" data-category="Data Analysis">
+            <div class="illustration"><img src="assets/projects/energie.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 01</span></div>
+            <div class="project-body"><p class="category">Data Analysis</p><h3>Énergie et climat au Maroc</h3><p>Étude de la consommation électrique, du mix énergétique et des émissions de gaz à effet de serre au Maroc.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Visualisation</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : Énergie et climat au Maroc">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>J’ai exploré et nettoyé trois jeux de données, puis étudié la relation entre la température et la consommation électrique. Les visualisations permettent de comparer la demande et les différentes sources de production.</p></template>
+            </div>
+          </article>
+          <article class="project" data-category="Big Data">
+            <div class="illustration"><img src="assets/projects/hadoop.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 02</span></div>
+            <div class="project-body"><p class="category">Big Data</p><h3>Architecture Hadoop distribuée</h3><p>Mise en place d’un cluster Hadoop de trois nœuds dans un environnement Docker.</p>
+              <ul class="tags" aria-label="Technologies"><li>Docker</li><li>HDFS</li><li>YARN</li><li>MapReduce</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : Architecture Hadoop distribuée">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>Le cluster réunit le stockage distribué avec HDFS, la gestion des ressources avec YARN et l’exécution des traitements avec MapReduce. Docker permet d’isoler les trois nœuds.</p></template>
+            </div>
+          </article>
+          <article class="project" data-category="Big Data">
+            <div class="illustration"><img src="assets/projects/iot.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 03</span></div>
+            <div class="project-body"><p class="category">Big Data</p><h3>Simulation de capteurs IoT</h3><p>Simulation et traitement d’un flux de données de capteurs avec Kafka et Redis.</p>
+              <ul class="tags" aria-label="Technologies"><li>Kafka</li><li>Redis</li><li>IoT</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : Simulation de capteurs IoT">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>Ce projet explore le parcours d’une mesure simulée, depuis sa production par un capteur jusqu’à son traitement. Kafka transporte les événements et Redis intervient dans la gestion des données.</p></template>
+            </div>
+          </article>
+          <article class="project" data-category="Business Intelligence">
+            <div class="illustration"><img src="assets/projects/banque.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 04</span></div>
+            <div class="project-body"><p class="category">Business Intelligence</p><h3>Analyse bancaire avec Power BI</h3><p>Conception de tableaux de bord et d’indicateurs pour explorer l’activité bancaire.</p>
+              <ul class="tags" aria-label="Technologies"><li>Power BI</li><li>Visualisation</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : Analyse bancaire avec Power BI">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>L’objectif est de rendre les indicateurs de performance bancaires lisibles dans des tableaux de bord et de faciliter leur exploration dans Power BI.</p></template>
+            </div>
+          </article>
+          <article class="project" data-category="Big Data">
+            <div class="illustration"><img src="assets/projects/hbase.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 05</span></div>
+            <div class="project-body"><p class="category">Big Data</p><h3>HBase — Hotspot et Salting</h3><p>Étude de la répartition des données et de l’influence des clés de lignes dans HBase.</p>
+              <ul class="tags" aria-label="Technologies"><li>HBase</li><li>Row keys</li><li>Salting</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : HBase — Hotspot et Salting">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>J’étudie comment le choix d’une clé de ligne peut concentrer les accès sur une région. Le salting consiste à ajouter un préfixe pour mieux répartir ces accès.</p></template>
+            </div>
+          </article>
+          <article class="project" data-category="Développement">
+            <div class="illustration"><img src="assets/projects/parc.svg" alt="" loading="lazy" width="440" height="210"><span class="project-id">PRJ / 06</span></div>
+            <div class="project-body"><p class="category">Développement</p><h3>Gestion du parc de véhicules</h3><p>Développement d’une application de gestion du parc de véhicules pendant mon stage à l’ONEE.</p>
+              <ul class="tags" aria-label="Technologies"><li>C#</li><li>Excel</li></ul>
+              <button class="detail" type="button" aria-haspopup="dialog" aria-label="Voir le projet : Gestion du parc de véhicules">Voir le projet <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+              <template class="project-detail"><p>À l’ONEE, branche Eau, la même saisie était répétée dans trois fichiers Excel. J’ai développé une application en C# pour automatiser cette saisie et limiter les doublons.</p></template>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section about" id="a-propos">
+      <div class="wrap about-grid"><div><p class="kicker"><span></span> À propos</p><h2>Mon parcours<span>.</span></h2><p class="about-location"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"></use></svg> Fkih Ben Salah, Maroc</p></div>
+        <div class="about-copy"><p class="lead">Je m’appelle Mustapha. J’étudie comment transformer des données brutes en informations que l’on peut comprendre et utiliser.</p>
+          <p>Après un BTS en développement des applications informatiques, j’ai rejoint l’École Supérieure de Technologie de Fkih Ben Salah, à l’Université Sultan Moulay Slimane. J’y prépare un Bachelor en Infrastructures, Traitement et Analyse de Données Massives.</p>
+          <p>Je m’intéresse à l’ingénierie et à l’analyse des données, aux architectures distribuées, à la Business Intelligence, à l’intelligence artificielle et au développement informatique.</p>
+          <p class="stage-note">Je recherche un stage de fin d’études de <strong>10 à 12 semaines</strong> à partir de la première semaine d’avril 2027.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="parcours"><div class="wrap"><p class="kicker"><span></span> Parcours</p><h2>Formation & expérience<span>.</span></h2>
+      <div class="journey"><div><h3 class="column-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#cap"></use></svg> Formation</h3><div class="timeline">
+        <details open><summary><small>2026 – 2027</small><strong>Bachelor Big Data</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></summary><p>École Supérieure de Technologie de Fkih Ben Salah · Université Sultan Moulay Slimane</p><p>Infrastructures, traitement et analyse de données massives. Formation en cours.</p></details>
+        <details><summary><small>2023 – 2026</small><strong>BTS Développement des Applications Informatiques</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></summary><p>Lycée technique Ibn Al-Haitam · Ouarzazate</p><p>Diplôme obtenu. Développement d’applications, algorithmique, bases de données et gestion de projets.</p></details>
+        <details><summary><small>2022 – 2023</small><strong>Sciences mathématiques et informatiques appliquées</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></summary><p>Faculté des Sciences de Meknès</p><p>Études en mathématiques appliquées, informatique et traitement de données.</p></details>
+        <details><summary><small>2021 – 2022</small><strong>Baccalauréat Sciences Physiques</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></summary><p>Lycée qualifiant · Tinejdad</p><p>Obtention du baccalauréat en sciences physiques.</p></details>
+      </div></div><div><h3 class="column-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#brief"></use></svg> Expériences professionnelles</h3>
+        <div class="experience"><small>Depuis juin 2026 · À distance</small><h4>Archivage numérique et gestion documentaire</h4><b>Association We Speak Citizen</b><p>Tri, renommage et organisation des archives sur Google Drive. Préparation de consignes de classement pour les nouveaux participants.</p></div>
+        <div class="experience"><small>Mai 2026 · Ouarzazate-Tinghir</small><h4>Développement d’applications informatiques</h4><b>ONEE · Branche Eau</b><p>Création d’une application de gestion du parc de véhicules en C# pour automatiser la saisie auparavant répétée dans trois fichiers Excel.</p></div>
+      </div></div></div>
+    </section>
+    <section id="competences" class="section skills"><div class="wrap"><p class="kicker"><span></span> Compétences</p><h2>Ma boîte à outils<span>.</span></h2>
+      <p class="section-desc">Technologies étudiées en formation ou utilisées dans mes projets.</p>
+      <div class="skill-rows">
+        <div class="skill-row"><h3>Langages</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/python.svg">Python</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/r.svg">R</li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#db"></use></svg>SQL</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/java.svg">Java</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/javascript.svg">JavaScript</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/c.svg">C</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/php.svg">PHP</li></ul></div>
+        <div class="skill-row"><h3>Big Data</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/hadoop.svg">Hadoop</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/hadoop.svg">HDFS</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/hadoop.svg">MapReduce</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/hadoop.svg">YARN</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/apachekafka.svg">Kafka</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/hbase.svg">HBase</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/sqoop.png">Sqoop</li></ul></div>
+        <div class="skill-row"><h3>Bases de données</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/mysql.svg">MySQL</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/microsoftsqlserver.svg">SQL Server</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/mongodb.svg">MongoDB</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/redis.svg">Redis</li></ul></div>
+        <div class="skill-row"><h3>Data science et analyse</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/pandas.svg">Pandas</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/numpy.svg">NumPy</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/matplotlib.svg">Matplotlib</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/seaborn.svg">Seaborn</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/ggplot2.webp">ggplot2</li></ul></div>
+        <div class="skill-row"><h3>Business Intelligence</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/powerbi.svg">Power BI</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/tableau.svg">Tableau</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/microsoftexcel.svg">Excel</li></ul></div>
+        <div class="skill-row"><h3>Développement web</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/html5.svg">HTML5</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/css3.svg">CSS3</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/react.svg">React</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/laravel.svg">Laravel</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/spring.svg">Spring Boot</li></ul></div>
+        <div class="skill-row"><h3>Outils et environnements</h3><ul><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/docker.svg">Docker</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/git.svg">Git</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/github.svg">GitHub</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/linux.svg">Linux</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/vscode.svg">VS Code</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/jupyter.svg">Jupyter Notebook</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/googlecolab.svg">Google Colab</li><li><img alt="" loading="lazy" width="23" height="23" src="assets/logos/rstudio.svg">RStudio</li></ul></div>
+      </div></div>
+    </section>
+    <section id="contact" class="section contact"><div class="wrap contact-grid"><div><p class="kicker"><span></span> Contact</p><h2>Échangeons<span>.</span></h2>
+      <p class="section-desc">Disponible pour un stage PFE de 10 à 12 semaines à partir de la première semaine d’avril 2027.</p>
+      <div class="contact-links"><div><a href="mailto:ourhalouch.mustapha@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"></use></svg>ourhalouch.mustapha@gmail.com</a><button class="icon-button" id="copy" aria-label="Copier l’adresse email" title="Copier l’adresse email"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"></use></svg></button></div><a href="https://wa.me/212620443194" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg>WhatsApp <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></a><a href="https://github.com/Ourhalouch" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg>GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></a></div>
+      <p id="copy-status" class="feedback" role="status"></p></div>
+      <form id="contact-form" action="https://wa.me/212620443194" method="get" target="_blank" rel="noopener">
+        <div class="form-row"><label>Votre nom<input name="name" required autocomplete="name" maxlength="100"></label><label>Votre email<input type="email" name="email" required autocomplete="email" maxlength="254"></label></div>
+        <label>Votre message<textarea name="text" required rows="4" maxlength="3000"></textarea></label>
+        <p>Le message s’ouvrira dans WhatsApp, où vous pourrez l’envoyer.</p>
+        <button type="submit" class="button primary">Continuer sur WhatsApp <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"></use></svg></button>
+      </form></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="#accueil" class="brand"><svg class="brand-mark" width="35" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="m18 2 14 8v16l-14 8-14-8V10z" stroke="currentColor" stroke-width="1.5"/><path d="M9 23V13l6 4 3-6 4 6 5-4v10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/></svg>Mustapha<span class="brand-end">.dev</span></a><span>© Mustapha Ourhalouch</span><a href="#accueil" class="top-link" aria-label="Revenir en haut de page"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#up"></use></svg></a></div></footer>
+  <a href="#accueil" class="top-link floating-top" aria-label="Revenir en haut de page"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#up"></use></svg></a>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" type="button" aria-label="Fermer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button><div id="dialog-content"></div></dialog>
 </body>
 </html>
