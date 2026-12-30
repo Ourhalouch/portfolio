@@ -239,6 +239,10 @@ dialog::backdrop { background: rgb(3 7 14 / .78); backdrop-filter: blur(5px); }
 .dialog-body { padding: 24px; }
 .dialog-body h2 { font-size: 1.8rem; margin: 7px 0 15px; }
 .dialog-body .tags { margin-bottom: 0; }
+.project-facts { margin: 0; }
+.project-facts dt { font-weight: 600; margin-top: 14px; }
+.project-facts dd { margin: 3px 0 0; color: var(--muted); }
+.project-screenshot { width: 100%; height: auto; margin-top: 16px; }
 body:has(dialog[open]) { overflow: hidden; }
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes pulse { 50% { box-shadow: 0 0 0 5px rgb(69 203 138 / .15); } }

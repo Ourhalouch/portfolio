@@ -209,8 +209,27 @@ for (const card of projects) {
     const title = document.createElement("h2");
     title.id = "dialog-title";
     title.textContent = card.querySelector("h3").textContent;
-    body.append(card.querySelector(".category").cloneNode(true), title,
-      card.querySelector("template").content.cloneNode(true), card.querySelector(".tags").cloneNode(true));
+    const fiche = card.querySelector(".project-detail");
+    body.append(card.querySelector(".category").cloneNode(true), title, fiche.content.cloneNode(true));
+
+    // L’illustration en tête de fiche et la capture réelle sont deux ressources distinctes.
+    if (fiche.dataset.screenshot) {
+      const capture = document.createElement("img");
+      capture.className = "project-screenshot";
+      capture.src = fiche.dataset.screenshot;
+      capture.alt = fiche.dataset.screenshotAlt || "Capture d’écran du projet " + title.textContent;
+      body.append(capture);
+    }
+    if (fiche.dataset.github) {
+      const depot = document.createElement("a");
+      depot.className = "hero-contact";
+      depot.href = fiche.dataset.github;
+      depot.textContent = "Voir le dépôt GitHub";
+      depot.target = "_blank";
+      depot.rel = "noopener";
+      body.append(depot);
+    }
+    body.append(card.querySelector(".tags").cloneNode(true));
     dialogContent.replaceChildren(card.querySelector(".illustration img").cloneNode(), body);
     dialog.showModal();
   });
